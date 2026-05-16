@@ -537,6 +537,35 @@ and receive a JSON summary like:
 }
 ```
 
+### Companion workflow: public X/Twitter leads
+
+For CRM agents that also need public X/Twitter context, install
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) beside this plugin.
+TweetClaw is the `@xquik/tweetclaw` OpenClaw plugin for searching
+tweets, searching tweet replies, exporting followers, looking up users,
+monitoring tweets, posting reviewed replies, and delivering webhooks
+through the Xquik API.
+
+Useful combined workflows:
+
+- Search tweets or tweet replies with TweetClaw, then create a Twenty
+  Note on the matching Person or Company with `twenty_notes_create`.
+- Export followers or run user lookup with TweetClaw, review the public
+  profile data, then create or update People and Companies in Twenty.
+- Monitor tweets with TweetClaw webhooks, then create Twenty Tasks for
+  follow-up while keeping destructive Twenty actions approval-gated.
+- Draft a reply with TweetClaw only after the agent summarizes the
+  Twenty activity timeline and the operator approves the write action.
+
+Install path:
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+```
+
+References: [npm package](https://www.npmjs.com/package/@xquik/tweetclaw)
+and [ClawHub listing](https://clawhub.ai/plugins/@xquik/tweetclaw).
+
 ## Smoke test
 
 ```bash
