@@ -107,7 +107,8 @@ change that introduced this reference.
 - The CHANGELOG mixes English and French entries.
 - `package-lock.json` is out of step with `package.json` for the `openclaw`
   development dependency: `npm ci` fails and the workflows fall back to
-  `npm install`. With the version this installs on 2026-12-10 (2026.6.35),
-  `npm run typecheck` and `npm run build` fail on the plugin entry point
-  (TS2742), on `main` as well as with this reference. The tests pass.
+  `npm install`. The installed `openclaw` version therefore varies: the
+  workflow installed 2026.12.7 on 2026-12-10 and passed, while a local install
+  that resolved 2026.6.35 failed `npm run typecheck` and `npm run build` on
+  the plugin entry point (TS2742).
 - The workflows reference actions by version tag, not by commit hash.
