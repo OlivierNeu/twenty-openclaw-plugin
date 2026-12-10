@@ -254,6 +254,7 @@ interface MetadataWriteResponse<TItem> {
   data?: Record<string, TItem>;
 }
 
+// docref: twenty-openclaw-plugin#tools.metadata
 export function buildMetadataTools(client: TwentyClient) {
   return [
     // -----------------------------------------------------------------

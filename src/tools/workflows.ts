@@ -114,6 +114,7 @@ interface WorkflowRunRecord {
   workflowVersionId: string;
 }
 
+// docref: twenty-openclaw-plugin#tools.workflows
 export function buildWorkflowTools(client: TwentyClient) {
   return [
     defineTwentyTool(

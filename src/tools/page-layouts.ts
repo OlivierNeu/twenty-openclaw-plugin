@@ -424,6 +424,7 @@ interface WidgetFetched {
 // Tool builder.
 // ---------------------------------------------------------------------------
 
+// docref: twenty-openclaw-plugin#tools.dashboards
 export function buildPageLayoutsTools(client: TwentyClient) {
   return [
     // -------- PageLayout top-level (8 tools) --------

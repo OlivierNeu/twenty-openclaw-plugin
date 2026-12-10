@@ -137,6 +137,7 @@ function stripTrailingSlash(url: string): string {
   return url.endsWith("/") ? url.slice(0, -1) : url;
 }
 
+// docref: twenty-openclaw-plugin#config.workspace-allowlist
 /**
  * Apply defaults and env substitution to the raw plugin config.
  *
