@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- Add the implementation reference (`docs/reference.md`), `docref` comment
+  markers in `src/` and the `tools/docrefs.py` consistency check. No runtime
+  change; none of these files enters the published package.
+
 ## [0.8.4] - 2026-05-14
 
 ### Changed — GAUGE_CHART rendu non-créable (Twenty 2.3 l'a supprimé)

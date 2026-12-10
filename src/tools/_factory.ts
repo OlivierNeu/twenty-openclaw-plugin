@@ -52,6 +52,7 @@ export interface TwentyToolDefinition<TSchema_ extends TSchema> {
   ) => Promise<unknown>;
 }
 
+// docref: twenty-openclaw-plugin#tools.factory
 /**
  * Wrap a {@link TwentyToolDefinition} into the `AgentTool` shape consumed
  * by `api.registerTool`. Captured in a closure so `client` is bound once

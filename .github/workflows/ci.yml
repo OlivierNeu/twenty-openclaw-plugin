@@ -3,8 +3,18 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
+      - "docrefs.toml"
+      - "tools/docrefs.py"
   pull_request:
     branches: [main]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
+      - "docrefs.toml"
+      - "tools/docrefs.py"
 
 jobs:
   test:

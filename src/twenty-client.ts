@@ -96,6 +96,7 @@ function buildQueryString(
   return `?${params.toString()}`;
 }
 
+// docref: twenty-openclaw-plugin#client.guard
 /**
  * Authenticated, workspace-aware Twenty REST client.
  *

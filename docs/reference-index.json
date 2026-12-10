@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "repository": "twenty-openclaw-plugin",
+  "elements": [
+    {
+      "id": "twenty-openclaw-plugin#approval.hook",
+      "title": "Human approval before an operation on the approval list",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/hooks/approval.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#client.guard",
+      "title": "Twenty client that refuses unlisted workspaces and writes in read-only mode",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/twenty-client.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#config.workspace-allowlist",
+      "title": "Configuration resolution, with the list of allowed workspaces and its default",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/config.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#tools.dashboards",
+      "title": "Operations on dashboards, tabs and widgets",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/tools/page-layouts.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#tools.factory",
+      "title": "Common construction of the operations offered to the agent",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/tools/_factory.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#tools.metadata",
+      "title": "Operations on the data model: objects and fields",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/tools/metadata.ts"
+      ],
+      "composed_of": []
+    },
+    {
+      "id": "twenty-openclaw-plugin#tools.workflows",
+      "title": "Operations on workflows",
+      "document": "docs/reference.md",
+      "status": "implemented",
+      "locations": [
+        "src/tools/workflows.ts"
+      ],
+      "composed_of": []
+    }
+  ]
+}

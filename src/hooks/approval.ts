@@ -203,6 +203,7 @@ function previewParams(params: Record<string, unknown>): string {
   return `${json.slice(0, PARAM_PREVIEW_CHARS)}…`;
 }
 
+// docref: twenty-openclaw-plugin#approval.hook
 /**
  * Build a `before_tool_call` handler bound to a resolved Twenty config.
  * Extracted as a factory so tests can exercise it without a full plugin
